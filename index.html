@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Good Handwriting</title>
+  <meta name="description" content="Benefits of having good handwriting: memory, motor skills, learning and confidence.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">Good Handwriting</a>
+  <button class="btn ghost nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main navigation"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="benefits.html">Benefits</a></li><li><a href="improve.html">Improve</a></li><li><a href="challenge.html">Challenge</a></li><li><a href="data.html">XML Data</a></li><li><a href="contact.html">Feedback</a></li></ul></nav>
+  <button id="themeBtn" class="btn ghost" type="button">Chalkboard mode</button>
+</header>
+<main>
+
+<section class="hero" aria-labelledby="h-home">
+  <div class="hero-text">
+    <h1 id="h-home">Your hand remembers what your eyes skim.</h1>
+    <p class="lead">Neat, steady handwriting helps you learn, remember and be understood. Write a few words on the pad and feel the difference from typing.</p>
+    <p><a class="btn" href="benefits.html">See the benefits</a></p>
+  </div>
+  <div class="pad-wrap">
+    <div class="pad"><canvas id="pad" aria-label="Writing pad. Draw with mouse, finger or stylus."></canvas></div>
+    <div class="pad-tools">
+      <label for="penColour">Ink <input id="penColour" type="color" value="#1b2a8a"></label>
+      <label for="penSize">Pen <input id="penSize" type="range" min="1" max="10" value="3"></label>
+      <button id="padClear" class="btn ghost" type="button">Clear</button>
+      <button id="padSave" class="btn" type="button">Save as PNG</button>
+      <span>Strokes: <strong id="strokeCount">0</strong></span>
+    </div>
+    <p><small>Fig. 1: Interactive writing pad built with the HTML canvas element</small></p>
+  </div>
+</section>
+
+<section aria-labelledby="h-why">
+  <h2 id="h-why">Why it still matters</h2>
+  <div class="row">
+    <article class="card ink"><h3>Memory</h3><p>Writing forces you to choose and rephrase ideas, which helps them stick.</p></article>
+    <article class="card ink"><h3>Motor skills</h3><p>Shaping letters trains finger control and hand-eye coordination.</p></article>
+    <article class="card ink"><h3>Confidence</h3><p>Clear writing is easier to read, so your work is understood the first time.</p></article>
+  </div>
+  <p style="margin-top:1rem"><a href="benefits.html">Browse all benefits and filter them</a></p>
+</section>
+
+<section aria-labelledby="h-time">
+  <h2 id="h-time">From clay to keyboard</h2>
+  <ol class="timeline">
+    <li><b>About 3200 BCE</b><br>The earliest known writing appears in Mesopotamia, pressed into clay.</li>
+    <li><b>1868</b><br>An early practical typewriter is patented, starting the move from pen to keys.</li>
+    <li><b>Today</b><br>Phones and laptops dominate, so deliberate handwriting practice matters more than before.</li>
+  </ol>
+</section>
+
+<section aria-labelledby="h-map">
+  <h2 id="h-map">Project requirements and where to find them</h2>
+  <div class="table-wrap"><table>
+    <caption>Table 1: Guideline checklist mapped to this site</caption>
+    <thead><tr><th>Requirement</th><th>Where</th></tr></thead>
+    <tbody>
+      <tr><td>Five interconnected pages</td><td>Six pages linked from the navigation bar</td></tr>
+      <tr><td>Semantic HTML5, forms, tables, lists</td><td>header, nav, main, section, article, figure, footer; forms on Improve and Feedback</td></tr>
+      <tr><td>External CSS and Flexbox</td><td>style.css, flex rows and cards on every page</td></tr>
+      <tr><td>Four or more JavaScript features</td><td>Chalkboard mode, writing pad, benefit filter, practice planner, stopwatch, quiz, XML checker, form validation</td></tr>
+      <tr><td>DOM manipulation and form validation</td><td>Filter, stopwatch table, XML table, Feedback form</td></tr>
+      <tr><td>XML file</td><td>benefits.xml, benefits.dtd, benefits.xsd and the XML Data page</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div><p><strong>Web Technology Lab 30261107</strong></p><p>Topic: Benefits of Having Good Handwriting</p></div>
+  <div><p>Abhyuday Singh Parihar</p><p>Enrolment No. Btech2601005, Branch EACE</p><p>MITS Gwalior</p></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

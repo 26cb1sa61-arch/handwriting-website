@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>XML Data | Good Handwriting</title>
+  <meta name="description" content="Benefits of having good handwriting: memory, motor skills, learning and confidence.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">Good Handwriting</a>
+  <button class="btn ghost nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="benefits.html">Benefits</a></li><li><a href="improve.html">Improve</a></li><li><a href="challenge.html">Challenge</a></li><li><a href="data.html" aria-current="page">XML Data</a></li><li><a href="contact.html">Feedback</a></li></ul></nav>
+  <button id="themeBtn" class="btn ghost" type="button">Chalkboard mode</button>
+</header>
+<main>
+
+<h1>XML data</h1>
+<p class="lead">The facts on this site are also stored as structured XML.</p>
+
+<section aria-labelledby="h-x1">
+  <h2 id="h-x1">Our XML files</h2>
+  <div class="row">
+    <div><h3>benefits.xml</h3>
+<pre>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;!DOCTYPE benefits SYSTEM "benefits.dtd"&gt;
+&lt;benefits topic="Benefits of Having
+                 Good Handwriting"&gt;
+  &lt;benefit id="1" category="brain"&gt;
+    &lt;title&gt;Stronger memory&lt;/title&gt;
+    &lt;summary&gt;...&lt;/summary&gt;
+  &lt;/benefit&gt;
+&lt;/benefits&gt;</pre></div>
+    <div><h3>benefits.dtd</h3>
+<pre>&lt;!ELEMENT benefits (benefit+)&gt;
+&lt;!ATTLIST benefits topic CDATA #REQUIRED&gt;
+&lt;!ELEMENT benefit (title, summary)&gt;
+&lt;!ATTLIST benefit
+  id CDATA #REQUIRED
+  category (brain|body|school|life)
+    #REQUIRED&gt;
+&lt;!ELEMENT title (#PCDATA)&gt;
+&lt;!ELEMENT summary (#PCDATA)&gt;</pre></div>
+  </div>
+  <p>Files: <a href="benefits.xml">benefits.xml</a>, <a href="benefits.dtd">benefits.dtd</a>, <a href="benefits.xsd">benefits.xsd</a>.</p>
+  <details><summary>What makes XML well-formed?</summary><p>One root element, every tag closed, correct nesting, quoted attribute values and matching upper and lower case in tag names.</p></details>
+  <details><summary>What makes XML valid?</summary><p>It is well-formed and also follows the rules in a DTD or XML Schema, such as allowing only the categories brain, body, school or life.</p></details>
+</section>
+
+<section aria-labelledby="h-x2">
+  <h2 id="h-x2">Well-formedness checker</h2>
+  <p>Press Check XML to parse the text below with the browser's DOMParser. Press Break it to see how one wrong tag causes an error.</p>
+  <label for="xmlInput">XML input</label>
+  <textarea id="xmlInput" class="mono" rows="14" spellcheck="false">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;benefits topic="Benefits of Having Good Handwriting"&gt;
+  &lt;benefit id="1" category="brain"&gt;
+    &lt;title&gt;Stronger memory&lt;/title&gt;
+    &lt;summary&gt;Writing by hand helps you remember.&lt;/summary&gt;
+  &lt;/benefit&gt;
+  &lt;benefit id="2" category="body"&gt;
+    &lt;title&gt;Fine motor control&lt;/title&gt;
+    &lt;summary&gt;Letter shaping trains your fingers.&lt;/summary&gt;
+  &lt;/benefit&gt;
+&lt;/benefits&gt;</textarea>
+  <p style="margin-top:.8rem"><button id="xmlCheck" class="btn" type="button">Check XML</button> <button id="xmlBreak" class="btn ghost" type="button">Break it</button></p>
+  <div id="xmlResult" role="status"></div>
+  <div class="table-wrap" style="margin-top:1rem"><table id="xmlTable"><caption>Table 5: Data parsed from the XML above</caption>
+    <thead><tr><th>ID</th><th>Category</th><th>Title</th><th>Summary</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section aria-labelledby="h-x3">
+  <h2 id="h-x3">HTML vs XML</h2>
+  <div class="table-wrap"><table>
+    <caption>Table 6: Comparison</caption>
+    <thead><tr><th>Point</th><th>HTML</th><th>XML</th></tr></thead>
+    <tbody>
+      <tr><td>Purpose</td><td>Display content</td><td>Describe and store data</td></tr>
+      <tr><td>Tags</td><td>Predefined</td><td>Defined by you</td></tr>
+      <tr><td>Closing tags</td><td>Some optional</td><td>Always required</td></tr>
+      <tr><td>Errors</td><td>Browser is forgiving</td><td>Parser stops</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div><p><strong>Web Technology Lab 30261107</strong></p><p>Topic: Benefits of Having Good Handwriting</p></div>
+  <div><p>Abhyuday Singh Parihar</p><p>Enrolment No. Btech2601005, Branch EACE</p><p>MITS Gwalior</p></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

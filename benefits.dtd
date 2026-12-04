@@ -1,0 +1,6 @@
+<!ELEMENT benefits (benefit+)>
+<!ATTLIST benefits topic CDATA #REQUIRED>
+<!ELEMENT benefit (title, summary)>
+<!ATTLIST benefit id CDATA #REQUIRED category (brain|body|school|life) #REQUIRED>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT summary (#PCDATA)>

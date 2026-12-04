@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Challenge | Good Handwriting</title>
+  <meta name="description" content="Benefits of having good handwriting: memory, motor skills, learning and confidence.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">Good Handwriting</a>
+  <button class="btn ghost nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="benefits.html">Benefits</a></li><li><a href="improve.html">Improve</a></li><li><a href="challenge.html" aria-current="page">Challenge</a></li><li><a href="data.html">XML Data</a></li><li><a href="contact.html">Feedback</a></li></ul></nav>
+  <button id="themeBtn" class="btn ghost" type="button">Chalkboard mode</button>
+</header>
+<main>
+
+<h1>Writing challenge</h1>
+<p class="lead">Time yourself writing on paper, then test what you have learned.</p>
+
+<section aria-labelledby="h-sw">
+  <h2 id="h-sw">Paper writing stopwatch</h2>
+  <div class="card ink">
+    <label for="swSentence">Choose a sentence</label>
+    <select id="swSentence">
+      <option>Good handwriting is a habit that grows with slow, careful practice.</option>
+      <option>Writing by hand helps me think about every idea I learn.</option>
+      <option>Clear letters and even spacing make my notes easy to read later.</option>
+    </select>
+    <p style="margin-top:1rem">Write this on paper:</p>
+    <p id="swTarget" class="target"></p>
+    <p class="big" id="swTime" aria-live="off">0.0 s</p>
+    <p><button id="swStart" class="btn" type="button">Start</button> <button id="swStop" class="btn ghost" type="button" disabled>Stop</button></p>
+    <label for="swLegible">How legible was it?</label>
+    <select id="swLegible"><option>Excellent</option><option selected>Good</option><option>Fair</option><option>Poor</option></select>
+    <div id="swOut" class="out" aria-live="polite">Press Start, write the sentence on paper, then press Stop.</div>
+  </div>
+  <div class="table-wrap" style="margin-top:1rem"><table id="swTable">
+    <caption>Table 4: Your attempts (fastest attempt highlighted)</caption>
+    <thead><tr><th>Attempt</th><th>Words</th><th>Seconds</th><th>Words per minute</th><th>Legibility</th></tr></thead><tbody></tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="h-quiz">
+  <h2 id="h-quiz">Quick quiz</h2>
+  <div class="card ink">
+    <div class="progress" aria-hidden="true"><i id="quizBar"></i></div>
+    <div id="quizBox" aria-live="polite"></div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div><p><strong>Web Technology Lab 30261107</strong></p><p>Topic: Benefits of Having Good Handwriting</p></div>
+  <div><p>Abhyuday Singh Parihar</p><p>Enrolment No. Btech2601005, Branch EACE</p><p>MITS Gwalior</p></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

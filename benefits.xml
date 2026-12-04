@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE benefits SYSTEM "benefits.dtd">
+<benefits topic="Benefits of Having Good Handwriting">
+  <benefit id="1" category="brain">
+    <title>Stronger memory</title>
+    <summary>Writing by hand slows you down, so you rephrase ideas and remember them better.</summary>
+  </benefit>
+  <benefit id="2" category="body">
+    <title>Fine motor control</title>
+    <summary>Forming letters trains finger control and hand-eye coordination.</summary>
+  </benefit>
+  <benefit id="3" category="school">
+    <title>Easier letter recognition</title>
+    <summary>Young learners who write letters tend to recognise them faster.</summary>
+  </benefit>
+  <benefit id="4" category="school">
+    <title>Clearer exam answers</title>
+    <summary>Legible answers are easier for examiners to read and mark.</summary>
+  </benefit>
+  <benefit id="5" category="life">
+    <title>Personal impression</title>
+    <summary>Neat notes, letters and signatures show care and feel personal.</summary>
+  </benefit>
+</benefits>

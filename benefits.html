@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Benefits | Good Handwriting</title>
+  <meta name="description" content="Benefits of having good handwriting: memory, motor skills, learning and confidence.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">Good Handwriting</a>
+  <button class="btn ghost nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="benefits.html" aria-current="page">Benefits</a></li><li><a href="improve.html">Improve</a></li><li><a href="challenge.html">Challenge</a></li><li><a href="data.html">XML Data</a></li><li><a href="contact.html">Feedback</a></li></ul></nav>
+  <button id="themeBtn" class="btn ghost" type="button">Chalkboard mode</button>
+</header>
+<main>
+
+<h1>Benefits of good handwriting</h1>
+<p class="lead">Filter by area or search for a word. Each card is one reason to keep writing by hand.</p>
+
+<section aria-labelledby="h-list">
+  <h2 id="h-list">Nine reasons</h2>
+  <div class="chip-row" role="group" aria-label="Filter benefits">
+    <button class="chip" data-cat="all" aria-pressed="true" type="button">All</button>
+    <button class="chip" data-cat="brain" aria-pressed="false" type="button">Brain</button>
+    <button class="chip" data-cat="body" aria-pressed="false" type="button">Body</button>
+    <button class="chip" data-cat="school" aria-pressed="false" type="button">School</button>
+    <button class="chip" data-cat="life" aria-pressed="false" type="button">Life</button>
+  </div>
+  <label for="benefitSearch">Search</label>
+  <input id="benefitSearch" type="search" placeholder="Try: memory, exam, motor">
+  <p id="benefitCount" role="status" style="margin-top:.6rem"></p>
+  <div class="row">
+    <article class="card ink benefit" data-cat="brain"><h3>Stronger memory</h3><p>Handwriting is slower than typing, so you rephrase ideas instead of copying them word for word. That extra thinking helps recall.</p></article>
+    <article class="card ink benefit" data-cat="brain"><h3>More brain activity</h3><p>Early brain-imaging studies suggest handwriting engages wider networks than typing. More research is still needed.</p></article>
+    <article class="card ink benefit" data-cat="brain"><h3>Fewer distractions</h3><p>A notebook has no notifications, which makes it easier to stay on one task.</p></article>
+    <article class="card ink benefit" data-cat="body"><h3>Fine motor control</h3><p>Forming letters trains finger control and hand-eye coordination, especially in children.</p></article>
+    <article class="card ink benefit" data-cat="body"><h3>A calm routine</h3><p>Many people find that slow, careful writing, such as journaling, helps them relax.</p></article>
+    <article class="card ink benefit" data-cat="school"><h3>Letter recognition</h3><p>Children who practise writing letters tend to recognise them faster, which supports early reading.</p></article>
+    <article class="card ink benefit" data-cat="school"><h3>Better spelling and composition</h3><p>Handwriting instruction is linked to better spelling and smoother sentence writing.</p></article>
+    <article class="card ink benefit" data-cat="school"><h3>Clearer exam answers</h3><p>Legible answers are easier to read and mark. Studies of marking have found that neat scripts can score higher.</p></article>
+    <article class="card ink benefit" data-cat="life"><h3>A personal impression</h3><p>Handwritten notes, letters and signatures feel personal and show care.</p></article>
+  </div>
+</section>
+
+<section aria-labelledby="h-vs">
+  <h2 id="h-vs">Handwriting and typing compared</h2>
+  <div class="table-wrap"><table>
+    <caption>Table 2: Where each method works well</caption>
+    <thead><tr><th>Point</th><th>Handwriting</th><th>Typing</th></tr></thead>
+    <tbody>
+      <tr><td>Speed</td><td>Slower</td><td>Faster</td></tr>
+      <tr><td>Note-taking style</td><td>Summarise in your own words</td><td>Easy to copy word for word</td></tr>
+      <tr><td>Editing and sharing</td><td>Harder</td><td>Easy</td></tr>
+      <tr><td>Distractions</td><td>Few</td><td>Many (apps, alerts)</td></tr>
+      <tr><td>Fine motor practice</td><td>High</td><td>Low</td></tr>
+    </tbody>
+  </table></div>
+  <details><summary>Is handwriting always better than typing?</summary>
+    <p>No. Typing is faster and better for long documents. Handwriting is most useful for learning, planning and anything you want to remember. Some well-known studies on note-taking have been hard to repeat, so treat the results as helpful signs rather than guarantees.</p></details>
+  <details><summary>Does good handwriting mean beautiful handwriting?</summary>
+    <p>No. Good handwriting is legible and consistent: even size, clear letter shapes and steady spacing. It does not need to look like calligraphy.</p></details>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div><p><strong>Web Technology Lab 30261107</strong></p><p>Topic: Benefits of Having Good Handwriting</p></div>
+  <div><p>Abhyuday Singh Parihar</p><p>Enrolment No. Btech2601005, Branch EACE</p><p>MITS Gwalior</p></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
